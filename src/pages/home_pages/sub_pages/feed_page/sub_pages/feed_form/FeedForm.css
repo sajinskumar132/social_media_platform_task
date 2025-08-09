@@ -1,0 +1,115 @@
+.feed-form-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.feed-form-toolbar {
+  border: 1px solid #ccc;
+  border-bottom: none;
+  border-radius: 4px 4px 0 0;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
+}
+
+/* Override default quill toolbar button styles for the attachment */
+.ql-attachment {
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 4px 6px;
+  display: flex;
+  align-items: center;
+  color: #2563eb; /* blue */
+}
+
+.ql-attachment:hover {
+  color: #1e40af;
+}
+
+.feed-form-quill-container {
+  border: 1px solid #ccc;
+  min-height: 150px;
+  background: white;
+  outline: none; /* prevent default blue outline */
+}
+
+/* Fix the click-to-focus issue by adding padding inside the editor container */
+.feed-form-quill-container .ql-container {
+  min-height: 140px;
+  cursor: text;
+  border: none !important; /* remove default quill border */
+}
+
+.feed-form-error {
+  color: #ef4444; /* Tailwind red-500 */
+  font-size: 0.875rem; /* text-sm */
+  margin-top: 0.25rem; /* mt-1 */
+}
+
+.feed-form-attachment-label {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #2563eb; /* Tailwind blue-600 */
+  transition: color 0.2s ease-in-out;
+}
+
+.feed-form-attachment-label:hover {
+  color: #1e40af; /* Tailwind blue-800 */
+}
+
+.feed-form-file-input {
+  display: none;
+}
+
+.feed-form-image-preview-container {
+  position: relative;
+  width: fit-content;
+  margin-top: 0.5rem;
+}
+
+.feed-form-image-preview {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 0.5rem; /* rounded-lg */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.feed-form-image-remove-btn {
+  position: absolute;
+  top: 0.25rem;
+  right: 0.25rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px; /* full */
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.feed-form-image-remove-btn:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.feed-form-submit-btn {
+  background-color: #2563eb; /* Tailwind blue-600 */
+  color: white;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.feed-form-submit-btn:hover {
+  background-color: #1e40af; /* Tailwind blue-800 */
+}

@@ -1,0 +1,77 @@
+.custom-header {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background: #07385F;
+  color: white;
+  /* display: flex;
+  justify-content: space-between;
+  align-items: center; */
+  display: grid;
+  grid-template-columns: 25% 50% 25%;
+  justify-content: center; 
+  align-items: center;
+  padding: 0px 20px;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+.custom-header-logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+.custom-header-nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.custom-header-nav-links a {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.custom-header-search-box {
+  background: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.custom-header-search-icon {
+  color: #07385F;
+  margin-right: 5px;
+}
+
+.custom-header-search-box input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.custom-header-right {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  align-items: center;
+}
+
+.custom-header-logout {
+  display: flex;
+  align-items: center;
+}
+.custom-header-user-name{
+  margin: 0;
+  font-weight: bold;
+}
+
+.custom-header-user-email{
+  margin: 0;
+}
